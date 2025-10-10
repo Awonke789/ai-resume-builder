@@ -1,0 +1,1 @@
+# AI-Powered Resume Builder UI Concept\n\nThis repository contains the concept and design for an AI-powered resume builder UI. The live design can be viewed [here](https://www.figma.com/make/WXYNy1LlmQQTBhiA9YCQvp/AI-Powered-Resume-Builder-UI?node-id=0-1&p=f&t=QeOIZvnrOtMHbugb-0&fullscreen=1).
